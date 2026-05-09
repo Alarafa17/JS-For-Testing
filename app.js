@@ -1,14 +1,19 @@
-const myAge = 50
+const side1 = "5"
+const side2 = "5"
+const side3 = "5"
 
-const age = 33
-const name = "Maryam"
-const sentence = " My name is " + name +"."+"I am "+age+"years old"
 
-console.log(sentence)
+if (side1===side2 && side2===side3){
+    console.log("Equilateral triangle")
+} else if (side1===side2 || side2===side3 || side1===side3) { 
+    console.log("Isoceles triangle")
+} else {
+    console.log("Scalene Triangle")
+}
 
-const day = "Tuesday"
-const position = "2nd"
-const output = "Today is "+ day+"."+"It is the "+position+" day of the week"+"."
 
-console.log(output)
+
+
+
+
 
