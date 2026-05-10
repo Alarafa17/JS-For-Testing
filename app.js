@@ -1,15 +1,15 @@
-const side1 = "5"
-const side2 = "5"
-const side3 = "5"
+function calculateAreaOfRectangle (length , width){
+    const product = length * width
 
-
-if (side1===side2 && side2===side3){
-    console.log("Equilateral triangle")
-} else if (side1===side2 || side2===side3 || side1===side3) { 
-    console.log("Isoceles triangle")
-} else {
-    console.log("Scalene Triangle")
+    console.log(product);
+  
 }
+
+calculateAreaOfRectangle(27, 9)
+
+
+
+
 
 
 
